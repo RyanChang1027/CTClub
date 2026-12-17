@@ -165,13 +165,13 @@ App.Events.tableLayout = (function (window, document) {
 
         table.setAttribute("draggable", "true");
         table.setAttribute("data-table-shape", shape);
-        table.setAttribute("data-capacity", "12");
+        table.setAttribute("data-capacity", "10");
 
         var label = document.createElement("span");
         label.textContent = "Table " + tableCount;
 
         table.appendChild(label);
-        renderTableSeats(table, 12);
+        renderTableSeats(table, 10);
         table.addEventListener("click", function () {
             selectTable(table);
         });
